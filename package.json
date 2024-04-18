@@ -1,12 +1,12 @@
 {
   "name": "zenkit-clone",
-  "version": "1.0.0",
+  "version": "2.0.0",
   "description": "This is a clone for the Zenkit task management APP",
   "main": "src/server.js",
   "type": "module",
   "scripts": {
-    "start": "node src/index.js",
-    "dev": "nodemon",
+    "start": "node init && node src/index.js",
+    "dev": "node init && nodemon",
     "test": "jest --watchAll"
   },
   "keywords": [],
